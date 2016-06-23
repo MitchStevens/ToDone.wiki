@@ -1,5 +1,3 @@
-<h1>Schedule</h1>
-
 Week 1 (19 Jun - 25 Jun)
 
 > **Mitch**: Finish Slider control<br>
