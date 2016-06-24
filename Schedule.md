@@ -11,4 +11,5 @@ Week 2 (26 Jun - 02 Jul)
 
 Week 3 (03 Jul - 07 Jul)
 
-> TODO
+> **Mitch**: Link up panes<br>
+> **Mitch**: Scale Panes for different aspect ratios and resolutions
