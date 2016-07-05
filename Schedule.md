@@ -9,7 +9,18 @@ Week 2 (26 Jun - 02 Jul)
 > **Lachy**: Create Read/Write capabilities<br>
 > **Lachy**: Investigate Android to JavaFX transformation, make a decision if it plausible for our app.
 
-Week 3 (03 Jul - 07 Jul)
+***
 
+Week 3 (03 Jul - 09 Jul) 
+
+> **Mitch**: Create Task Creation Pane with full functionality<br>
+> **Lachy**: Create an hello world test app in javafx, port to android. Investigate limitations (if any) of porting a javafx app to android
+
+***
+
+Week 4 (10 Jul - 16 Jul)
+
+> **Mitch**: Create (v\ basic) Title screen, about screen<br>
+> **Both**: Figure out final configuration of screens<br>
 > **Mitch**: Link up panes<br>
-> **Mitch**: Scale Panes for different aspect ratios and resolutions
+> **Lachy**: Port the app as is to android.
