@@ -11,12 +11,10 @@ Week 2 (26 Jun - 02 Jul)
 
 ***
 
-Week 3 (03 Jul - 09 Jul) 
+Week 3 (03 Jul - 09 Jul)
 
 > **Mitch**: Create Task Creation Pane with full functionality<br>
 > **Lachy**: Create an hello world test app in javafx, port to android. Investigate limitations (if any) of porting a javafx app to android
-
-***
 
 Week 4 (10 Jul - 16 Jul)
 
